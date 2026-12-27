@@ -7,8 +7,8 @@
   },
   "server": {
     "ip": "example.aternos.me",
-    "port": 25565,
-    "version": "1.21.1"
+    "port": 19132,
+    "version": "26.71.1"
   },
   "position": {
     "enabled": true,
